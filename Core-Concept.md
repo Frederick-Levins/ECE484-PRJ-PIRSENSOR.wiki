@@ -1,4 +1,4 @@
-#Idea
+# Idea
 The idea is defining, proposing, and building an alarm system (LED and Buzzer) interfacing a HC-SR501 PIR motion detector sensor to an Arduino Uno. This is to enable knowledge and skills development, first-hand experience with low level programming, create a directory for chips in combination with the whole class, and to receive points for the midterm assignment in ECE 484 at Miami of Ohio.
 
 ## Workflow
