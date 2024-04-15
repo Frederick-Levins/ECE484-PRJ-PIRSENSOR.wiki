@@ -2,8 +2,8 @@
 
 The integrated circuit involved is used to allow for usage and amplification of output of an LED and buzzer powered through an Arduino that is reading input from an HC-SR501. The components used are described below:
 
-1. _Two NPN Transistors _
-
+1. _Two NPN Transistors_
+ 
 - The transistors allow to amplify the voltage into both the buzzer and the LED. This is required because the Arduino pins won't produce proper voltage for a bright enough LED nor a loud enough buzzer. The transistors overcome this by regulating 0V and 5V in to each component through waiting for the Arduino to enable pins 9 (LED) and 10 (Buzzer).
 
 2. _One Active Piezo Buzzer_
