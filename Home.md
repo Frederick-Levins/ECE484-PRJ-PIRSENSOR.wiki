@@ -1,1 +1,1 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FMiami_RedHawks&psig=AOvVaw3aMyRrsfpPbyV-_RjtPQtA&ust=1713230305898000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCODwurGGw4UDFQAAAAAdAAAAABAE)Welcome to the ECE484-PRJ-PIRSENSOR wiki!
+Welcome to the WIKI of my 484 midterm interfacing project.
