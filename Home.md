@@ -16,4 +16,4 @@ This wiki is created to show workflow and interoperability amongst aspects, clar
 
 
 **Usage and Application**
-* This page completes the wiki and summarizes the project. It looks to offer applications and total usage.
+* This page completes the wiki and summarizes the project. It looks to offer applications and total usage. This also has two videos of live demonstration.
