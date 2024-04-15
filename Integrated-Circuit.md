@@ -30,3 +30,11 @@ The integrated circuit involved is used to allow for usage and amplification of 
 
 - Flow of current/voltage through IC/Microcontroller/Sensor.
 
+Image of No Motion Detected:
+![No_Motion_Detected](https://github.com/Frederick-Levins/ECE484-PRJ-PIRSENSOR/assets/82481374/3df891ae-50ff-42fa-86c4-375b081ae536)
+
+Image of Motion Detected:
+![Motion_Detected](https://github.com/Frederick-Levins/ECE484-PRJ-PIRSENSOR/assets/82481374/51ca118d-03fd-4f36-a98c-05f6db10ae36)
+
+
+It is important to note the change in states, one is armed and the other is disarmed. It is also important to recognize wiring, especially how the base of the transistors receive the pin outs.
