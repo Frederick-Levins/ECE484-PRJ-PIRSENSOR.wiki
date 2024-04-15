@@ -1,7 +1,7 @@
 # Welcome to the WIKI of my 484 midterm interfacing project.
 
 
-This wiki is created to show workflow and interoperability amongst aspects, clarify all aspects of development, and increase viewability and repeatability of the project overall. For information into the code please see the specific files and comments within for further understanding. The WIKI is ordered with five pages:
+This wiki is created to show workflow and interoperability amongst aspects, clarify all aspects of development, and increase viewability and repeatability of the project overall. For information into the code please see the specific files and comments within for further understanding. The WIKI is ordered with four pages:
 
 **Home**
 
