@@ -13,4 +13,4 @@ The workflow followed a simple path of development described below:
 4. Test integration of code, IC, and AVR flow, see compile_script.py for compilation and interaction with AVR
 **Needs**
 
-5. Ensure workable logic and structure through repeated testing, see videos linked at start of WIKI
+5. Ensure workable logic and structure through repeated testing, see videos linked at end of WIKI
