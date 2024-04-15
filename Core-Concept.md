@@ -6,7 +6,7 @@ The workflow followed a simple path of development described below:
 
 1. Researching and understanding the HC-SR501 PIR sensor to enable deep understanding and eventual application, see Midterm_Presentation for more in-depth analysis
 
-2. Develop Arduino based code to ensure proper functionality of chip, as well as have a baseline for programming logic, see Original_Arduino.ino for code
+2. Develop Arduino based code to ensure proper functionality of chip, as well as have a baseline for programming logic
 
 3. Convert Arduino code (2) to workable, low-level C that can interact with the AVR flow, see PIR.c for final code
 
