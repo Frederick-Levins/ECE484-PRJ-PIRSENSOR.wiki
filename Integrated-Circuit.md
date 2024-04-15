@@ -1,6 +1,8 @@
-**Integrated Circuit**
+# Overall
 
-The integrated circuit involved is used to allow for usage and amplification of output of an LED and buzzer powered through an Arduino that is reading input from an HC-SR501. The components used are described below:
+The integrated circuit involved is used to allow for usage and amplification of output of an LED and buzzer powered through an Arduino that is reading input from an HC-SR501. 
+
+## Components
 
 1. _Two NPN Transistors_
  
@@ -29,6 +31,8 @@ The integrated circuit involved is used to allow for usage and amplification of 
 7. _Variety of Wires_
 
 - Flow of current/voltage through IC/Microcontroller/Sensor.
+
+### Images
 
 Image of No Motion Detected:
 ![No_Motion_Detected](https://github.com/Frederick-Levins/ECE484-PRJ-PIRSENSOR/assets/82481374/3df891ae-50ff-42fa-86c4-375b081ae536)
