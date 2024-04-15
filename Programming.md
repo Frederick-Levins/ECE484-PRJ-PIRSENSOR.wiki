@@ -1,1 +1,2 @@
+# Code
 The programming of this system is very simple, but useful. It is based in low-level C for functionality and compilation is done in python. The integration to the Arduino is done through AVR. See PIR.c and compile_script.py for more information and explanation through comments. See HOME for proper setup with directories.
